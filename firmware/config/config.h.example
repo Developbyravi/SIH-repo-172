@@ -1,0 +1,32 @@
+#pragma once
+
+// ============================================================
+// HEY ISRO - ESP32-S3 Hardware Pinout & System Configuration
+// ============================================================
+
+// Microcontroller: ESP32-S3 WROOM-1 N16R8 (Xtensa LX7, 240 MHz, 16 MB Flash, 8 MB PSRAM)
+
+// I2S INMP441 Microphone Wiring Configuration
+#define I2S_BCLK_PIN    5   // Bit Clock
+#define I2S_WS_PIN      6   // Word Select / LR Clock
+#define I2S_DIN_PIN     4   // Serial Data In (SD)
+// INMP441 L/R pin must be connected to GND (Left Channel)
+// INMP441 VDD -> 3.3V, GND -> GND
+
+// Audio Sampling Parameters
+#define SAMPLE_RATE_HZ  16000
+#define SAMPLE_BITS     16
+#define AUDIO_CHANNELS  1   // Mono
+
+// Model Inference & Feature Extraction Settings
+#define FFT_SIZE        512
+#define HOP_LENGTH      160
+#define NUM_MELS        128
+#define NUM_MFCC        20
+#define NUM_FRAMES      101
+
+// Post-Trigger Network Credentials Placeholder
+#define WIFI_SSID       "YOUR_WIFI_SSID"
+#define WIFI_PASSWORD   "YOUR_WIFI_PASSWORD"
+#define SERVER_HOST     "192.168.1.100"
+#define SERVER_PORT     8765
