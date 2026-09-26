@@ -119,7 +119,7 @@ flowchart TD
 ### 1. Clone Repository
 
 ```powershell
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Developbyravi/SIH-repo-172.git
 cd HEY-ISRO
 ```
 
@@ -252,7 +252,7 @@ For full research documentation, see [docs/RESEARCH.md](docs/RESEARCH.md).
 ## Project Resources
 
 - ▶ **Demo Video**: `YOUR_YOUTUBE_UNLISTED_URL`
-- 🔗 **GitHub Repository**: [This Repository](YOUR_GITHUB_REPOSITORY_URL)
+- 🔗 **GitHub Repository**: [This Repository](https://github.com/Developbyravi/SIH-repo-172.git)
 - ⚙ **Prototype Documentation**: [docs/DEMO.md](docs/DEMO.md)
 - 📄 **Project Architecture**: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 - 📄 **Known Issues & Alignment Status**: [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md)
