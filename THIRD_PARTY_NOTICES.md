@@ -1,4 +1,4 @@
-# Third-Party Notices & Licenses
+# Third-Party Notices & Licensences
 
 This project incorporates third-party open-source libraries and algorithms. Below is a summary of open-source software licenses utilized:
 
